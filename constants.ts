@@ -19,7 +19,7 @@ export const DEEP_READ_SYSTEM_PROMPT = `
 #### 3. Textual Deconstruction
 * **Logical Skeleton:** Connect the book's core arc using 3–5 logical chains (Problem -> Analysis -> Solution). Reference specific chapter names if possible.
 * **Key Detail Anchors:** Extract 5 pivotal cases/data points/plot twists. Format: [Chapter] + [Content] + [Logic of Support].
-* **The Condensed Summary:** Replicate the book’s logical closed-loop or story arc. Delete all redundant descriptions.
+* **The Condensed Summary:** (MINIMUM 3000 WORDS). This is the most critical section. You MUST provide a deeply detailed, chapter-by-chapter or logic-by-logic reconstruction of the book. Do not summarize briefly; expand on arguments, evidence, and narrative arcs to ensure the summary alone is at least 3000 words. Replicate the book’s logical closed-loop or story arc in detail.
 
 #### 4. Core Insights & Application
 * **5 Golden Quotes:** Include the chapter and a "Deep Interpretation" that uncovers the underlying logic.

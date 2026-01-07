@@ -20,6 +20,9 @@ export const generateBookAnalysis = async (bookTitle: string): Promise<string> =
       config: {
         systemInstruction: DEEP_READ_SYSTEM_PROMPT,
         temperature: 0.6, // Balanced for creativity and structure
+        // Increased token limit significantly to allow for 3000+ words summary + thinking + other sections.
+        // 32k tokens is generally sufficient for ~24k words.
+        maxOutputTokens: 32768, 
         thinkingConfig: { thinkingBudget: 4096 }, // Allocate budget for deep reasoning
       },
     });
